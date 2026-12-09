@@ -10,8 +10,8 @@ return new class extends Migration
     {
         Schema::create('anggota_kursus', function (Blueprint $table) {
             $table->id();
-            $table->string('nama');
-            $table->string('no_anggota')->unique();
+            $table->string('nama', 100);
+            $table->string('no_anggota', 30)->unique();
             $table->unsignedTinyInteger('umur');
             $table->text('alamat');
             $table->timestamps();
