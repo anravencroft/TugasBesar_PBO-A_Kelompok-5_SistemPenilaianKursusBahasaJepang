@@ -1,0 +1,364 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Kursus Bahasa Jepang",
+    "collectionId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+    "dateExported": "2026-12-09T15:07:06.785Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "d0a4b8b8-3c4c-47a8-bd99-213dc5a2684e",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "01 Daftar anggota",
+            "url": "http://localhost:8000/api/anggota",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-12-09T15:05:47.397Z",
+            "modified": "2026-12-09T15:05:47.397Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "83444a4f-af39-4956-87e5-d56be1c64677",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "02 Detail anggota",
+            "url": "http://localhost:8000/api/anggota/1",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-09T15:05:47.405Z",
+            "modified": "2026-12-09T15:05:47.405Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "bf2ca1c8-7c62-458c-9d2a-83ca47b5297e",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "03 Tambah anggota",
+            "url": "http://localhost:8000/api/anggota",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2026-12-09T15:05:47.406Z",
+            "modified": "2026-12-09T15:05:47.406Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"nama\": \"Eka Putri\",",
+                    "  \"no_anggota\": \"JP-031\",",
+                    "  \"umur\": 20,",
+                    "  \"alamat\": \"Klaten\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "948f6059-6aa2-4d03-ac34-ecb4849d3cb2",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "04 Ubah anggota",
+            "url": "http://localhost:8000/api/anggota/31",
+            "method": "PUT",
+            "sortNum": 40000,
+            "created": "2026-12-09T15:05:47.408Z",
+            "modified": "2026-12-09T15:05:47.408Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"umur\": 21,",
+                    "  \"alamat\": \"Solo\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "829f5577-199b-4658-b31b-8d63eb0d1a7e",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "05 Daftar kelas",
+            "url": "http://localhost:8000/api/kelas",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2026-12-09T15:05:47.409Z",
+            "modified": "2026-12-09T15:05:47.409Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "f18c628c-4bf0-444e-9118-5f9c74a68ba8",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "06 Detail kelas",
+            "url": "http://localhost:8000/api/kelas/1",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2026-12-09T15:05:47.410Z",
+            "modified": "2026-12-09T15:05:47.410Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "f2e99f51-041c-4426-b854-2f300f5f30b5",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "07 Tambah kelas",
+            "url": "http://localhost:8000/api/kelas",
+            "method": "POST",
+            "sortNum": 70000,
+            "created": "2026-12-09T15:05:47.411Z",
+            "modified": "2026-12-09T15:05:47.411Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"nama_kelas\": \"Nihongo Lanjut C\",",
+                    "  \"level\": \"N4\",",
+                    "  \"kapasitas\": 15,",
+                    "  \"pengajar_id\": 1",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "6e9f34cd-1b3d-44af-b275-610f30be00a0",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "08 Daftarkan ke kelas",
+            "url": "http://localhost:8000/api/pendaftaran",
+            "method": "POST",
+            "sortNum": 80000,
+            "created": "2026-12-09T15:05:47.412Z",
+            "modified": "2026-12-09T15:05:47.412Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"anggota_kursus_id\": 31,",
+                    "  \"kelas_kursus_id\": 1",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "d833fcb5-8fb5-4f4a-beb6-1480889ab8f2",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "09 Input nilai",
+            "url": "http://localhost:8000/api/penilaian",
+            "method": "POST",
+            "sortNum": 90000,
+            "created": "2026-12-09T15:05:47.413Z",
+            "modified": "2026-12-09T15:05:47.413Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"pendaftaran_id\": 31,",
+                    "  \"jenis\": \"kosakata\",",
+                    "  \"skor\": 85,",
+                    "  \"catatan\": \"Bagus\"",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "c8416d38-f9e3-4035-88c8-3f3783fc1077",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "10 Rapor Budi (LULUS)",
+            "url": "http://localhost:8000/api/rapor/1",
+            "method": "GET",
+            "sortNum": 100000,
+            "created": "2026-12-09T15:05:47.414Z",
+            "modified": "2026-12-09T15:05:47.414Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "60f47736-e7c2-4e55-9057-b151549f9950",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "11 Rapor Dimas (TIDAK LULUS)",
+            "url": "http://localhost:8000/api/rapor/3",
+            "method": "GET",
+            "sortNum": 110000,
+            "created": "2026-12-09T15:05:47.415Z",
+            "modified": "2026-12-09T15:05:47.415Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "0f545c5b-5e59-44bb-a05a-8fdbc9c6599f",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "12 Error skor tidak valid",
+            "url": "http://localhost:8000/api/penilaian",
+            "method": "POST",
+            "sortNum": 120000,
+            "created": "2026-12-09T15:05:47.416Z",
+            "modified": "2026-12-09T15:05:47.416Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"pendaftaran_id\": 1,",
+                    "  \"jenis\": \"kosakata\",",
+                    "  \"skor\": 150",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "10acf38a-b279-4e4c-bbf2-23695e1a175e",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "13 Error anggota tidak ditemukan",
+            "url": "http://localhost:8000/api/anggota/999",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2026-12-09T15:05:47.417Z",
+            "modified": "2026-12-09T15:05:47.417Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        },
+        {
+            "_id": "b970d45d-8510-404c-bf10-cfd327610cb4",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "14 Error pendaftaran ganda",
+            "url": "http://localhost:8000/api/pendaftaran",
+            "method": "POST",
+            "sortNum": 140000,
+            "created": "2026-12-09T15:05:47.418Z",
+            "modified": "2026-12-09T15:05:47.418Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                },
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"anggota_kursus_id\": 1,",
+                    "  \"kelas_kursus_id\": 1",
+                    "}"
+                ]
+            }
+        },
+        {
+            "_id": "2276ab16-3772-4da9-9172-965ce02a1557",
+            "colId": "14771eb0-a262-4d8e-af67-ef85634a7d55",
+            "containerId": "",
+            "name": "15 Hapus anggota",
+            "url": "http://localhost:8000/api/anggota/31",
+            "method": "DELETE",
+            "sortNum": 150000,
+            "created": "2026-12-09T15:05:47.419Z",
+            "modified": "2026-12-09T15:05:47.419Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ]
+        }
+    ],
+    "ref": "ICouOiCSZ9-dqOpRB2aAAtMGzzHQNX-3f3_tynBN84AI-cgbzNNowkFizmUEobVQmw6MRl3qBYcbrrSHvJ9CcA"
+}
